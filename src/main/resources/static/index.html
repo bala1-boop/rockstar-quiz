@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>The Rockstar Quiz</title>
+  <link rel="stylesheet" href="/style.css" />
+</head>
+<body>
+  <header class="header">
+    <h1>🎸 The Rockstar Quiz</h1>
+    <p class="subtitle">Test your general knowledge — type A, B, C, or D</p>
+  </header>
+
+  <main class="container">
+    <section id="quiz-card" class="card hidden">
+      <div class="question-meta">
+        <span id="progress">Question 1 of 10</span>
+        <span id="score">Score: 0</span>
+      </div>
+      <h2 id="question-text"></h2>
+      <ul id="options" class="options"></ul>
+
+      <form id="answer-form" class="answer-form">
+        <label for="answer-input">Your answer (A/B/C/D):</label>
+        <input id="answer-input" type="text" maxlength="1" placeholder="A" required pattern="[A-Da-d]" />
+        <button type="submit" class="btn">Submit</button>
+      </form>
+
+      <div id="feedback" class="feedback"></div>
+      <button id="next-btn" class="btn secondary hidden">Next</button>
+    </section>
+
+    <section id="start-card" class="card">
+      <h2>Ready to rock?</h2>
+      <p>10 questions. Instant feedback. Score as you go.</p>
+      <button id="start-btn" class="btn primary">Start Quiz</button>
+    </section>
+
+    <section id="result-card" class="card hidden">
+      <h2>Your Result</h2>
+      <p id="final-score"></p>
+      <p id="final-message" class="final-message"></p>
+      <button id="restart-btn" class="btn">Play Again</button>
+    </section>
+  </main>
+
+  <footer class="footer">© <span id="year"></span> The Rockstar Quiz</footer>
+
+  <script src="/app.js"></script>
+</body>
+</html>

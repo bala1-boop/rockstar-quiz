@@ -1,0 +1,42 @@
+:root {
+  --bg: #0f172a; /* slate-900 */
+  --card: #111827; /* gray-900 */
+  --text: #e5e7eb; /* gray-200 */
+  --muted: #94a3b8; /* slate-400 */
+  --primary: #22c55e; /* green-500 */
+  --secondary: #334155; /* slate-700 */
+  --danger: #ef4444; /* red-500 */
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0; font-family: system-ui, -apple-system, Segoe UI, Roboto, Ubuntu, Cantarell, Noto Sans, Helvetica, Arial, "Apple Color Emoji", "Segoe UI Emoji";
+  background: linear-gradient(135deg, #0b1020, #0f172a);
+  color: var(--text);
+  min-height: 100vh; display: flex; flex-direction: column;
+}
+.header { text-align: center; padding: 2rem 1rem; }
+.header h1 { margin: 0 0 .25rem; font-size: clamp(1.8rem, 4vw, 2.5rem); }
+.subtitle { color: var(--muted); margin: 0; }
+.container { width: 100%; max-width: 760px; margin: 0 auto; padding: 1rem; flex: 1; }
+.card {
+  background: radial-gradient(1200px 400px at 10% 0%, rgba(34,197,94,0.08), transparent), var(--card);
+  border: 1px solid #1f2937; border-radius: 1rem; padding: 1.25rem; box-shadow: 0 10px 30px rgba(0,0,0,0.35);
+}
+.question-meta { display: flex; justify-content: space-between; color: var(--muted); font-size: .95rem; margin-bottom: .75rem; }
+.options { list-style: none; padding: 0; margin: 1rem 0; }
+.options li { padding: .75rem 1rem; background: #0b1223; border: 1px solid #1f2937; border-radius: .75rem; margin: .5rem 0; }
+.answer-form { display: grid; grid-template-columns: 1fr auto auto; gap: .5rem; align-items: center; }
+.answer-form label { color: var(--muted); }
+#answer-input { padding: .6rem .8rem; border-radius: .5rem; border: 1px solid #334155; background: #0b1223; color: var(--text); text-transform: uppercase; }
+.btn { cursor: pointer; padding: .7rem 1rem; border-radius: .6rem; border: 1px solid #334155; background: #131a2e; color: var(--text); font-weight: 600; }
+.btn:hover { filter: brightness(1.1); }
+.btn.primary { background: #17301f; border-color: #14532d; }
+.btn.secondary { background: #182235; }
+.feedback { margin-top: .75rem; font-weight: 700; }
+.feedback.correct { color: var(--primary); }
+.feedback.incorrect { color: var(--danger); }
+.hidden { display: none; }
+.footer { text-align: center; color: var(--muted); font-size: .9rem; padding: 1rem; }
+@media (max-width: 480px) {
+  .answer-form { grid-template-columns: 1fr; }
+}

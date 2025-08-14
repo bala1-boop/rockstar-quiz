@@ -1,0 +1,62 @@
+[
+  {
+    "id": 1,
+    "text": "What is the capital of France?",
+    "options": {"A": "Berlin", "B": "Madrid", "C": "Paris", "D": "Rome"},
+    "answer": "C"
+  },
+  {
+    "id": 2,
+    "text": "Who wrote 'Romeo and Juliet'?",
+    "options": {"A": "William Shakespeare", "B": "Charles Dickens", "C": "Jane Austen", "D": "Mark Twain"},
+    "answer": "A"
+  },
+  {
+    "id": 3,
+    "text": "Which planet is known as the Red Planet?",
+    "options": {"A": "Venus", "B": "Mars", "C": "Jupiter", "D": "Saturn"},
+    "answer": "B"
+  },
+  {
+    "id": 4,
+    "text": "What is H2O commonly known as?",
+    "options": {"A": "Hydrogen", "B": "Oxygen", "C": "Salt", "D": "Water"},
+    "answer": "D"
+  },
+  {
+    "id": 5,
+    "text": "In computing, what does 'CPU' stand for?",
+    "options": {"A": "Central Processing Unit", "B": "Computer Personal Unit", "C": "Central Peripheral Unit", "D": "Control Processing Unit"},
+    "answer": "A"
+  },
+  {
+    "id": 6,
+    "text": "Which ocean is the largest?",
+    "options": {"A": "Atlantic", "B": "Indian", "C": "Pacific", "D": "Arctic"},
+    "answer": "C"
+  },
+  {
+    "id": 7,
+    "text": "Who painted the Mona Lisa?",
+    "options": {"A": "Vincent van Gogh", "B": "Pablo Picasso", "C": "Leonardo da Vinci", "D": "Claude Monet"},
+    "answer": "C"
+  },
+  {
+    "id": 8,
+    "text": "What gas do plants primarily absorb for photosynthesis?",
+    "options": {"A": "Carbon Dioxide", "B": "Oxygen", "C": "Nitrogen", "D": "Hydrogen"},
+    "answer": "A"
+  },
+  {
+    "id": 9,
+    "text": "Which language is primarily spoken in Brazil?",
+    "options": {"A": "Spanish", "B": "Portuguese", "C": "French", "D": "English"},
+    "answer": "B"
+  },
+  {
+    "id": 10,
+    "text": "What is the largest mammal in the world?",
+    "options": {"A": "African Elephant", "B": "Blue Whale", "C": "Giraffe", "D": "Hippopotamus"},
+    "answer": "B"
+  }
+]
